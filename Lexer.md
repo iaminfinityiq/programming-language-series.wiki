@@ -9,8 +9,8 @@ The lexer is easy to implement, like almost anyone at the intermediate level can
   6. If it starts with a digit, then create a number by repetitively adding characters to the number until you hit a non-digit character. In my case, the '.' is also considered as a digit character, but the '.' count must be kept track because if your '.' count is 2 or higher, it is no longer a valid number. Else, add a number token with the value of the specific value to the tokens list.
   7. If you meet an unexpected character, throw an error of it.
 
-Here are some test examples to check if you implemented correctly:
+Here are some test cases to check if you implemented correctly:
   1. 1 + 2 * 3
-    Tokens: (number 1) (plus +) (number 2) (times *) (number 3)
+    Tokens: (`number` `1`) (`plus` `+`) (`number` `2`) (`times` `*`) (`number` `3`)
   2. (24 - 57.35) / (3 + 6 * 8)
-    Tokens: (openparen '(') (number 24) (minus -) (number 57.35) (closeparen ')') (divide /) (openparen '(') (number 3) (plus +) (number 6) (times *) (numbers 8) (closeparen ')')
+    Tokens: (`openparen` `(`) (`number` `24`) (`minus` `-`) (`number` `57.35`) (`closeparen` `)`) (`divide` `/`) (`openparen` `(`) (`number` `3`) (`plus` `+`) (`number` `6`) (`times` `*`) (`numbers` `8`) (`closeparen` `)`)
