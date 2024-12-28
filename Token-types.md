@@ -1,0 +1,1 @@
+A token type consists of a string which represents the type of a token. This is important because it can help us later on.
