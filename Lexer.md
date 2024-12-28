@@ -11,6 +11,6 @@ The lexer is easy to implement, like almost anyone at the intermediate level can
 
 Here are some test cases to check if you implemented correctly:
   1. 1 + 2 * 3
-    Tokens: (`number` `1`) (`plus` `+`) (`number` `2`) (`times` `*`) (`number` `3`)
+<br>    Tokens: (`number` `1`) (`plus` `+`) (`number` `2`) (`times` `*`) (`number` `3`)
   2. (24 - 57.35) / (3 + 6 * 8)
-    Tokens: (`openparen` `(`) (`number` `24`) (`minus` `-`) (`number` `57.35`) (`closeparen` `)`) (`divide` `/`) (`openparen` `(`) (`number` `3`) (`plus` `+`) (`number` `6`) (`times` `*`) (`numbers` `8`) (`closeparen` `)`)
+<br>    Tokens: (`openparen` `(`) (`number` `24`) (`minus` `-`) (`number` `57.35`) (`closeparen` `)`) (`divide` `/`) (`openparen` `(`) (`number` `3`) (`plus` `+`) (`number` `6`) (`times` `*`) (`numbers` `8`) (`closeparen` `)`)
