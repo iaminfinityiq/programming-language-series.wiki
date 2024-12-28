@@ -1,0 +1,2 @@
+An error is basically an object that represents your error. It consists of the error name, which is a string, and the reason, which is also a string. If I take this as an example, here is the Python's error message format:
+`{error_name}: {reason}`
