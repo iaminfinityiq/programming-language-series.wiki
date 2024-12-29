@@ -1,7 +1,7 @@
 The lexer (also known as the tokenizer) divides your code into a list of [tokens](https://github.com/iaminfinityiq/programming-language-series/wiki/Tokens). These [tokens](https://github.com/iaminfinityiq/programming-language-series/wiki/Tokens) are important because they will be used to implement syntaxes for your programming language.
 
 The lexer is easy to implement like almost anyone at the intermediate level can do it.
-  1. Keep track of the index in your code. This can be done using a variable called index or just maybe popping off each character from the string (the string was converted into a list of characters)
+  1. Keep track of the characters in your code. This can be done using a variable called index or just maybe popping off each character from the string (the string was converted into a list of characters)
   2. Make a while loop that is running until your index reaches the end of the string.
   3. Inside your while loop, check if your character is a '+' for example, a '-', or even a digit!
   4. If it is an operator like '+' or '-' or some other symbols like '=', then add the token with the token type of your own character with your name in it.
