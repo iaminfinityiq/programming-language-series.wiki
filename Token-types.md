@@ -2,3 +2,4 @@ A token type consists of a string that represents the type of token. This is imp
 
 Related:
   1. [Tokens](https://github.com/iaminfinityiq/programming-language-series/wiki/Tokens)
+  2. [Lexer](https://github.com/iaminfinityiq/programming-language-series/wiki/Lexer)
