@@ -7,7 +7,7 @@ The lexer is easy to implement like almost anyone at the intermediate level can 
   4. If it is an operator like '+' or '-' or some other symbols like '=', then add the token with the token type of your own character with your name in it.
   5. If it is a whitespace, ignore it (unless you want your line to end with '\n')
   6. If it starts with a digit, then create a number by repetitively adding characters to the number until you hit a non-digit character. In my case, the '.' is also considered as a digit character, but the '.' count must be kept track because if your '.' count is 2 or higher, it is no longer a valid number. Otherwise, add a number token with the value of the specific value to the tokens list.
-  7. If you meet an unexpected character, throw an error of it.
+  7. If you meet an unexpected character, throw an [error](https://github.com/iaminfinityiq/programming-language-series/wiki/Errors) of it.
 
 Here are some test cases to check if you implemented correctly:
   1. 1 + 2 * 3
